@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Manager Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📊 Project Manager</h1>
+
+    <!-- Stats -->
+    <div class="stats">
+        <div class="card">
+            <h3 id="total">0</h3>
+            <p>Total Tasks</p>
+        </div>
+        <div class="card">
+            <h3 id="done">0</h3>
+            <p>Completed</p>
+        </div>
+        <div class="card">
+            <h3 id="progress">0%</h3>
+            <p>Progress</p>
+        </div>
+    </div>
+
+    <!-- Add Task -->
+    <div class="add">
+        <input type="text" id="taskInput" placeholder="Enter task...">
+        <select id="status">
+            <option value="todo">Todo</option>
+            <option value="progress">In Progress</option>
+            <option value="done">Done</option>
+        </select>
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar">
+        <div id="bar"></div>
+    </div>
+
+    <!-- Task List -->
+    <div id="taskList" class="tasks"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
